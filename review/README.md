@@ -20,4 +20,4 @@ Procédure :
 5. Pour chaque ligne de `arbitrage.tsv`, relire le résumé et remplir `decision_finale` et `justification`.
 6. Reporter les décisions dans `data/primary_studies.tsv`, puis relancer `scripts/analysis.py` et `scripts/build_xlsx.py`.
 
-Second évaluateur utilisé : (à compléter : modèle, version, date)
+Second évaluateur utilisé : GPT-6 (OpenAI), le 6 décembre 2026.
