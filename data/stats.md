@@ -3,7 +3,7 @@
 - Base : 45, snowballing : 26
 - Revues : 21, conférences : 50
 - 2017-2021 : 34, 2022-2026 : 37
-- Compromis explicite (tradeoff=Y) : 15
+- Compromis explicite (tradeoff=Y) : 14
 - Résumé disponible : 50
 
 ## paradigm
@@ -44,10 +44,10 @@
 - Retour d'expérience : 3 (4 %)
 
 ## contribution
-- Architecture : 16 (23 %)
+- Architecture : 17 (24 %)
 - Système / outil : 18 (25 %)
 - Benchmark / évaluation : 13 (18 %)
-- Méthode / algorithme : 11 (15 %)
+- Méthode / algorithme : 10 (14 %)
 - Conceptuelle : 11 (15 %)
 - Leçons apprises : 2 (3 %)
 

@@ -37,4 +37,4 @@ Second évaluateur utilisé : GPT-6 (OpenAI), le 6 décembre 2026.
 Les kappas des facettes à plusieurs codes sont la moyenne des kappas calculés code par code.
 La classification d'avant arbitrage est conservée dans `data/primary_studies_initial.tsv`.
 L'accord nul sur `tradeoff` (8 désaccords sur 9 dans le même sens) a conduit à durcir la règle
-et à recoder cette facette sur l'ensemble du corpus : 41 études codées Y avant, 15 après.
+et à recoder cette facette sur l'ensemble du corpus : 41 études codées Y avant, 14 après.

@@ -6,7 +6,7 @@ S49	research_type	PHIL	EXP	OPIN	Avis sur l'existant
 S50	research_type	VAL	EVAL	EVAL	Derniere phrase dit que c'est déployé
 S66	research_type	SP	VAL	VAL	Tests évoqués
 S71	research_type	VAL	SP	SP	Pas de tests évoqués dans le titre
-S01	tradeoff	Y	N	Y	More brokers ect..
+S01	tradeoff	Y	N	N	Plus de brokers améliore jusqu'à un point, sans coût formulé : pas de compromis explicite (règle stricte)
 S14	tradeoff	Y	N	N	Pas mentionné
 S16	tradeoff	Y	N	N	Experimental results show that Ursa matches the performance of traditional Kafka clusters at a fraction of the cost, offering up to a 10x reduction in infrastructure expenses.
 S40	tradeoff	Y	N	N	Pas moyen de savoir (sans résumé) ; règle stricte : compromis non explicite donc N
@@ -18,7 +18,7 @@ S66	tradeoff	N	Y	Y	Results show slightly higher latency and memory usage
 S14	contribution	SYS	ARCH	SYS	Dynamic tables
 S29	contribution	SYS	ARCH	SYS	Kafka Streams
 S38	contribution	METH	CONC	METH	"""we present a new approach"""
-S40	contribution	SYS	METH	METH	"""we propose a novel database replication architecture called HANA Asynchronous Parallel Table Replication (ATR)"""
+S40	contribution	SYS	METH	ARCH	"""we propose a novel database replication architecture called HANA Asynchronous Parallel Table Replication (ATR)"""
 S49	contribution	CONC	BENCH	CONC	On dirait surtout une étude de l'existant
 S14	paradigm	NRT	EVENT|NRT	EVENT|NRT	Stream processing
 S16	paradigm	EVENT	EVENT|NRT	EVENT|NRT	quasi temps reel
