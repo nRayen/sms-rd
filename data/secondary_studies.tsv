@@ -1,0 +1,19 @@
+ref	year	authors	title	venue	doi	type	scope	found_via
+SEC01	2022	Hyrynsalmi	The State-of-the-Art of the Integration Platforms as a Service research	IWSiB (ACM/IEEE)	10.1145/3524614.3528634	SLR	iPaaS	rendu 1/2
+SEC02	2021	Laigner, Zhou, Vaz Salles et al.	Data Management in Microservices: State of the Practice, Challenges, and Research Directions	PVLDB 14(13)	10.14778/3484224.3484232	multi-méthodes (dont SLR)	données en microservices	rendu 1/2
+SEC03	2023	Foidl, Golendukhina, Ramler, Felderer	Data pipeline quality: Influencing factors, root causes of data-related issues, and processing problem areas for developers	Journal of Systems and Software	10.1016/j.jss.2023.111855	revue + enquête	qualité des pipelines	requête secondaire
+SEC04	2025	Goedegebuure, Kumara, Driessen et al.	Data Mesh: A Systematic Gray Literature Review	ACM Computing Surveys 57(1)		SGLR (114 docs)	data mesh	recherche web
+SEC05	2021	Zouari, Kabachi, Boukadi et al.	Data Management in the Data Lake: A Systematic Mapping	IDEAS (ACM)	10.1145/3472163.3472173	SMS	data lake	requête secondaire
+SEC06	2019	Romdhani, Bennani, Ghedira-Guegan et al.	Trusted Data Integration in Service Environments: A Systematic Mapping	LNCS (Springer)	10.1007/978-3-030-33702-5_18	SMS	intégration de services	requête secondaire
+SEC07	2020	Mehmood, Anees	Challenges and Solutions for Processing Real-Time Big Data Stream: A Systematic Literature Review	IEEE Access	10.1109/access.2020.3005268	SLR	flux temps réel	requête secondaire
+SEC08	2024	Mallek, Ghozzi, Gargouri	Real-Time ETL for Multimedia Sources: A Systematic Literature Review	LNNS (Springer)	10.1007/978-3-031-64850-2_6	SLR	ETL temps réel (multimédia)	requête secondaire
+SEC09	2026	Hochkamp, Reuver, Rabe	Systematic review of data integration methods in the context of data preparation for enterprise information systems	Procedia Computer Science	10.1016/j.procs.2026.02.465	SLR	méthodes d'intégration (préparation)	requête secondaire
+SEC10	2024	Song, Zhou, Cui et al.	A survey on hybrid transactional and analytical processing	VLDB Journal	10.1007/s00778-024-00858-9	survey	HTAP	screening (E-SEC)
+SEC11	2024	Zhang, Li, Zhang et al.	HTAP Databases: A Survey	IEEE TKDE	10.1109/tkde.2024.3389693	survey	HTAP	screening (E-SEC)
+SEC12	2023	Hai, Koutras, Quix, Jarke	Data Lakes: A Survey of Functions and Systems	IEEE TKDE	10.1109/tkde.2023.3270101	survey	data lake	snowballing (E-SEC)
+SEC13	2024	Harby, Zulkernine	Data Lakehouse: A survey and experimental study	Information Systems	10.1016/j.is.2024.102460	survey + expérience	lakehouse	snowballing (E-SEC)
+SEC14	2017	Ali, Wrembel	From conceptual design to performance optimization of ETL workflows: current state of research and open problems	VLDB Journal	10.1007/s00778-017-0477-2	survey	workflows ETL	snowballing (E-SEC)
+SEC15	2023	Zhang, Soto, Markl	A survey on transactional stream processing	VLDB Journal	10.1007/s00778-023-00814-z	survey	flux transactionnels	screening (E-SEC)
+SEC16	2025	Gieß, Hutterer	The Future of Data Management: A Delimitation of Data Platforms, Data Spaces, Data Meshes, and Data Fabrics	ISeB (Springer)	10.1007/s10257-025-00707-4	revue structurée (189 contributions)	plateformes / mesh / fabric	snowballing (E-SEC)
+SEC17	2023	Chai, Wang, Luo et al.	Data Management for Machine Learning: A Survey	IEEE TKDE		survey narratif	données pour le ML	fichier du groupe
+SEC18	2025	Mohammad	Analysis of Design Patterns and Benchmark Practices in Apache Kafka Event-Streaming Systems	ICICyTA (IEEE)	10.1109/icicyta68677.2025.11362748	synthèse structurée	patterns Kafka	screening (E-SEC)

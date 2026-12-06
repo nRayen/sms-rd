@@ -1,0 +1,170 @@
+rank	openalex	direction	year	title	decision
+B0	W3146147323	B	2021	Lakehouse: A New Generation of Open Platforms that Unify Data Warehousing and Advanced Analytics	IN:S46
+B1	W2890864835	B	2017	Study of Methods to Achieve Near Real Time ETL	IN:S47
+B2	W3085924233	B	2020	TiDB: a Raft-based HTAP database	E-ENGINE
+B3	W2612041618	B	2017	BatchDB: Efficient Isolated Execution of Hybrid OLTP+OLAP Workloads	E-ENGINE
+B4	W2579082966	B	2017	The Case For Heterogeneous HTAP	E-VENUE
+B5	W3085441975	B	2020	F1 Lightning: HTAP as a service	IN:S48
+B6	W3029815469	B	2020	Handling Highly Contended OLTP Workloads Using Fast Dynamic Partitioning	E-ENGINE
+B7	W3015369924	B	2020	Adaptive HTAP through Elastic Resource Scheduling	E-ENGINE
+B8	W2735400742	B	2017	A Comparative Review of Data Warehousing ETL Tools with New Trends and Industry Insight	IN:S49
+B9	W2971076479	B	2019	AnalyticDB: real-time OLAP database system at Alibaba cloud	E-ENGINE
+B10	W2962328801	BF	2019	DOD-ETL: distributed on-demand ETL for near real-time business intelligence	IN:S50
+B11	W3171610324	B	2021	A dataspace-based framework for OLAP analyses in a high-variety multistore	E-SCOPE
+B12	W2898620264	B	2018	Analysis of Change Data Capture Method in Heterogeneous Data Sources to Support RTDW	IN:S51
+B13	W2787642979	B	2017	User interface support for a big ETL data processing pipeline (highway toll)	E-SCOPE
+B14	W3002255338	B	2020	Real Time Data Warehouse Updates Through ETL Using Change Data Capture Method	IN:S52
+B15	W2781592841	B	2017	The challenges of ETL for data integration in near real-time environment	E-VENUE
+B16	W2890886377	B	2017	CDC and Union based near real time ETL	IN:S53
+B17	W4206536784	B	2022	Data Mesh: Concepts and Principles of a Paradigm Shift in Data Architectures	IN:S54
+B18	W2785444232	B	2018	Data lake: a new ideology in big data era	E-VENUE
+B19	W4396571399	BF	2024	HyBench: A New Benchmark for HTAP Databases	IN:S55
+B20	W4285136703	B	2022	Advancing Data Architectures with Data Mesh Implementations	IN:S56
+B21	W4214903737	B	2022	Data Lakes: A Survey Paper	E-SEC
+B22	W2970992672	B	2019	Data lake management: challenges and opportunities	E-SCOPE
+B23	W2883354997	B	2018	Data Lake Lambda Architecture for Smart Grids Big Data Analytics	E-SCOPE
+B24	W2752854719	B	2017	From conceptual design to performance optimization of ETL workflows: current state of research and open problems	E-SEC
+B25	W2971089366	B	2019	Towards a Cost Model to Optimize User-Defined Functions in an ETL Workflow	E-SCOPE
+B26	W2935175755	B	2019	Parallelizing user-defined functions in the ETL workflow using orchestration style sheets	E-VENUE
+B27	W3014077413	B	2020	On Evaluating Performance of Balanced Optimization of ETL Processes for Streaming Data Sources	E-VENUE
+B28	W4367032190	B	2023	Data Lakes: A Survey of Functions and Systems	E-SEC
+B29	W2612261081	B	2017	Azure Data Lake Store: A Hyperscale Distributed File Service	E-SCOPE
+B30	W4255463977	B	2017	Data Lakes	E-SCOPE
+B31	W4318185132	B	2022	From Data Warehouse to Lakehouse: A Comparative Review	E-SEC
+B32	W4321257284	B	2023	Spatial big data architecture: From Data Warehouses and Data Lakes to the LakeHouse	E-SCOPE
+B33	W4319323609	B	2023	Towards Avoiding the Data Mess: Industry Insights from Data Mesh Implementations	E-VENUE
+B34	W4285587305	B	2022	DLToDW: Transferring Relational and NoSQL Databases from a Data Lake	E-SCOPE
+B35	W3198836988	B	2021	Reference Architecture for Running Large Scale Data Integration Experiments	E-SCOPE
+B36	W2590085425	B	2017	From Traditional Data Warehouse To Real Time Data Warehouse	IN:S57
+B37	W2591612218	B	2017	Incremental ETL Pipeline Scheduling for Near Real-Time Data Warehouses	E-VENUE
+B38	W2583699183	B	2017	Data Ingestion for the Connected World	IN:S58
+B39	W2607374815	B	2017	Atrak: a MapReduce-based data warehouse for big data	E-SCOPE
+B40	W2809297885	B	2018	An Innovative Lambda-Architecture-Based Data Warehouse Maintenance Framework	IN:S59
+B41	W2886606509	B	2018	Improving QoS in real-time data warehouses by using feedback control scheduling	E-VENUE
+B42	W4312738011	B	2022	ByteHTAP: ByteDance's HTAP system with high data freshness and strong data consistency	IN:S60
+B43	W2849741571	B	2018	ETL-aware materialized view selection in semantic data stream warehouses	E-SCOPE
+B44	W2739645123	B	2017	A Variety-Sensitive ETL Processes	E-SCOPE
+B45	W3185316233	B	2021	Cloud-based event-driven architecture for real-time data processing in wireless sensor networks	E-SCOPE
+B46	W2893377854	B	2018	Geospatial IoT - The Need for Event-Driven Architectures in Spatial Data Infrastructures	E-VENUE
+B47	W2898588065	B	2018	Rethinking Concurrency Control for In-Memory OLAP DBMSs	E-ENGINE
+B48	W2605112828	B	2017	QoS-LS: QoS-based Load Scheduling Algorithm in Real-Time Data Warehouse	E-SCOPE
+B49	W4407853190	B	2025	Building a modern data platform based on the data lakehouse architecture and cloud-native ecosystem	E-SCOPE
+B50	W4387687010	B	2023	The Data Lakehouse: Data Warehousing and More	E-VENUE
+B51	W4296973065	B	2022	Deep Lake: a Lakehouse for Deep Learning	E-VENUE
+B52	W4408761705	B	2025	Stream Processing with Apache Kafka: Real-Time Data Pipelines	E-VENUE
+B53	W4399151459	B	2024	Evaluating NoSQL Databases for OLAP Workloads	E-VENUE
+B54	W4221156673	BF	2022	OLxPBench: Real-time, Semantically Consistent, and Domain-specific HTAP benchmarking	IN:S61
+B55	W4410719153	B	2024	Designing Event-Driven Architecture for Financial Systems Using Kafka, Camunda BPM	E-VENUE
+B56	W4399588252	B	2024	On the migration of domain driven design to CQRS with event sourcing software architecture	E-VENUE
+B57	W3203754680	BF	2021	HTAP With Reactive Streaming ETL	E-VENUE
+B58	W4384284191	B	2023	Real-Time Analytics: Concepts, Architectures, and ML/AI Considerations	E-SEC
+B59	W4402898151	B	2024	Data Lakehouse: A survey and experimental study	E-SEC
+B60	W4394932854	B	2024	The Lakehouse: State of the Art on Concepts and Technologies	E-SEC
+B61	W4404877558	B	2024	Real-Time Analytics In Streaming Big Data: Techniques And Applications	E-VENUE
+B62	W4401624027	B	2024	The evolution of data storage architectures: examining the secure value of the Data Lakehouse	E-SCOPE
+B63	W4412865476	B	2025	Snowflake Data Warehousing for Multi-Region BFSI Analytics	E-VENUE
+B64	W4377020710	B	2023	Kafka-based Architecture in Building Data Lakes for Real-time Data Streams	E-VENUE
+B65	W4407639654	B	2025	Near-Real-Time Event-Driven System for Calculating Peak Ground Acceleration	E-VENUE
+B66	W4319586544	B	2022	Separating Storage and Compute with the Databricks Lakehouse Platform	E-SCOPE
+B67	W4417354593	F	2025	Building a healthcare data warehouse: considerations, opportunities, and challenges	E-VENUE
+B68	W7162429289	BF	2026	ByteHouse: ByteDance's Cloud-Native Data Warehouse	E-SCOPE
+B69	W7222660588	F	2026	Product Costing in Data Pipelines	E-VENUE
+B70	W4412474290	F	2025	The Future of Data Management: A Delimitation of Data Platforms, Data Spaces, Data Meshes, and Data Fabrics	E-SEC
+B71	W7140093446	F	2026	A Decade of Horizontal Fragmentation Methods in OLAP: A Scoping Review	E-VENUE
+B72	W4411075643	F	2025	The development and use of data warehousing in clinical settings: a scoping review	E-VENUE
+B73	W7117549267	F	2025	Leveraging AI and ML for Predictive Monitoring and Error Mitigation in CDC Pipelines	E-VENUE
+B74	W7121487678	F	2026	A Systematic Literature Review of Distributed Data Warehouse Architectures	E-SEC
+B75	W4296077689	BF	2022	Distributed real-time ETL architecture for unstructured big data	IN:S62
+B76	W4413014924	F	2025	PUSHtap: PIM-based In-Memory HTAP with Unified Data Storage Format	E-ENGINE
+B77	W4415564071	F	2025	Data lakes versus data warehouses: choosing the right approach for big data analytics	E-SCOPE
+B78	W4402042577	F	2024	Two Birds With One Stone: Designing a Hybrid Cloud Storage Engine for HTAP	E-ENGINE
+B79	W4391692225	F	2024	Building Advanced Web Applications Using Data Ingestion and Data Processing Tools	E-VENUE
+B80	W7125157082	F	2023	Multimodal data pipelines for AI systems	E-VENUE
+B81	W4389611627	F	2023	Rethink Query Optimization in HTAP Databases	E-ENGINE
+B82	W4413985225	F	2025	Twisted Twin: Memory Management Approach in HTAP Systems	E-ENGINE
+B83	W4414266722	F	2025	veDB-HTAP: A Highly Integrated, Efficient and Adaptive HTAP System	E-ENGINE
+B84	W4407964909	F	2025	Scaling a Data Warehouse System with Machine Learning Integration for Stock Market Forecasting	E-VENUE
+B85	W4285260815	F	2022	A Systematic Review of Challenges, Tools, and Myths of Big Data Ingestion	E-SEC
+B86	W7138351946	F	2025	Intelligent Evolution of AWS Glue for Scalable Serverless ETL	E-SCOPE
+B87	W4412748489	F	2025	HTAP benchmark in financial scenarios	E-VENUE
+B88	W4383645860	BF	2023	Benchmarking HTAP databases for performance isolation and real-time analytics	E-VENUE
+B89	W4388517003	F	2023	ETL applied to Klarna e-commerce dataset	E-SCOPE
+B90	W4400422458	F	2024	Discovering Data Domains and Products in Data Meshes Using Semantic Blueprints	E-VENUE
+B91	W4295007948	F	2022	A Survey on Advancements of Real-Time Analytics Architecture Components	E-SEC
+B92	W4389933552	F	2023	A Streaming Application for Real-Time Analytics of Seismic Data	E-SCOPE
+B93	W4390972804	F	2024	Towards a Trustworthy and Efficient ETL Pipeline for ATM Transaction Data	E-VENUE
+B94	W4406622302	F	2024	Real-Time Analytics in the Cloud: Innovations in Stream Processing	E-VENUE
+B95	W4403337522	F	2022	Utilizing Cloud-Based Data Warehouses for Advanced Analytics: A Comparative Study	E-VENUE
+B96	W7117165819	F	2023	Low-Latency Data Pipelines Using Kafka and Snowflake	E-VENUE
+B97	W4401666599	F	2024	A Temporal Metadata Management Approach for Data Lakes	E-SCOPE
+B98	W4411967765	F	2025	Enhancing Data Warehouse Performance Through Query Caching Mechanisms	E-SCOPE
+B99	W4412546056	F	2025	Fault-tolerant replication in vector search systems	E-VENUE
+B100	W4412733099	BF	2025	Web3Bench: A Web3 Based HTAP Benchmark	IN:S63
+B101	W4412757354	F	2025	Data Mesh: Challenges and Barriers in Mastering Decentralized Data Volumes	IN:S64
+B102	W7125172204	BF	2025	EABF: An ETL-Aware Benchmarking Framework for Hybrid OLTP-OLAP Workloads	E-VENUE
+B103	W7127366960	F	2025	Testing Data Pipeline Limits for Stock Market Forecasting with Machine Learning	E-SCOPE
+B104	W7139036287	BF	2025	Vodka: Rethink Benchmarking Philosophy in HTAP Systems	IN:S65
+B105	W7161544388	F	2026	Translytical Processing via DB-OS Co-designed Buffer	E-ENGINE
+B106	W7167056848	F	2026	A Data Mesh Architecture for IoT-Edge-Cloud Continuum Smart City Systems	IN:S66
+B107	W7167580055	F	2026	Integrating Data Mesh and Data Spaces for Distributed Intelligence in the IoT-Edge-Cloud Continuum	E-VENUE
+B108	W7214728506	F	2026	HeraDB: Real-time Analysis of Transaction-Centric HTAP with CPU-GPU Hybrid Query Execution	E-ENGINE
+B109	W7220660753	F	2026	Real-Time DDoS Attack Detection Using Machine Learning and Event-Driven Architecture	E-SCOPE
+B110	W7220720265	F	2026	Agentic Orchestration for Self-Healing Data Pipelines	E-SCOPE
+B111	W7222703823	F	2026	Implementacion de un Data Warehouse para la toma de decisiones	E-VENUE
+B112	W7222922622	BF	2026	GraphHTAP-Bench: An HTAP Benchmarking Framework for Graph Databases	E-SCOPE
+B113	W7222930157	F	2025	ETL-Based Architecture for Business Rule Centralization and Version Control	E-SCOPE
+B114	W7231671118	F	2026	From Event Streams to Autonomous Agents: Real-Time Data Pipelines for Agentic AI Systems	E-VENUE
+B115	W7239614630	F	2026	A Simple and Reliable Benchmark for Data Freshness in HTAP	E-VENUE
+B116	W7241580284	F	2026	Identity-Governed Event-Driven Architecture for High-Volume Regulated Workflows	E-VENUE
+B117	W7242392828	F	2026	Event-driven vs batch integration architectures: performance and fault propagation analysis	E-VENUE
+B118	W4414139543	F	2022	The Role of ETL Pipelines in Scalable Business Intelligence: A Comparative Study of Data Integration Tools	E-VENUE
+B119	W4410188078	F	2025	Beyond ETL: How AI Agents Are Building Self-Healing Data Pipelines	E-VENUE
+B120	W7215281834	F	2022	Best Practices for Data Transformation in Healthcare ETL	E-VENUE
+B121	W4294904080	F	2022	Near-data processing in database systems on native computational storage under HTAP workloads	E-ENGINE
+B122	W7167483262	F	2022	Cloud Data Engineering Strategies for Large-Scale Financial Data Integration	E-VENUE
+B123	W4391567801	F	2024	A Model for Enhancing Unstructured Big Data Warehouse Execution Time	E-VENUE
+B124	W3194367797	F	2023	No DBA? No Regret! Multi-Armed Bandits for Index Tuning of Analytical and HTAP Workloads	E-ENGINE
+B125	W4382356139	F	2023	Logical big data integration and near real-time data analytics	IN:S67
+B126	W4399310961	F	2024	PPAC-CDW: A Privacy-Preserving Access Control Scheme for Cloud Data Warehouse	E-SCOPE
+B127	W4388479934	F	2023	Efficient OLAP query processing across cuboids in distributed data warehousing environment	E-SCOPE
+B128	W3138816033	F	2020	Metadata-Driven Industrial-Grade ETL System	E-SCOPE
+B129	W4399530172	F	2024	Implementing Middleware Architecture for Automated Data Pipeline over Cloud Technologies	E-SCOPE
+B130	W4385078254	F	2023	Os-ETL: A High-Efficiency, Open-Scala Solution for Integrating Heterogeneous Data	E-VENUE
+B131	W4411272000	F	2025	AI-Driven Fault-Tolerant ETL Pipelines for Enhanced Data Integration and Quality	E-SCOPE
+B132	W4414427856	F	2025	Perseus: Strong Consistency and High Data Freshness for Scalable Geo-distributed HTAP	E-ENGINE
+B133	W4391134964	F	2024	The multi-criteria evaluation of research efforts based on ETL software	E-SCOPE
+B134	W4408056029	F	2025	Enterprise Data Integration in the Cloud Era: A Strategic Framework for Success	E-VENUE
+B135	W4387614438	F	2023	Towards a Scalable and Efficient ETL	E-VENUE
+B136	W2941475075	F	2019	OLAP over Probabilistic Data Cubes II	E-SCOPE
+B137	W3085824626	F	2020	Asymmetric-partition replication for highly scalable distributed transaction processing	E-SCOPE
+B138	W3131854784	F	2021	Towards Comparative Analysis of Resumption Techniques in ETL	E-VENUE
+B139	W4285328228	F	2021	A novel solution to perform real-time ETL process based on non-intrusive and reactive concepts	IN:S68
+B140	W3128701672	F	2021	Building Resilience into the Metadata-Based ETL Process Using Open Source Big Data Technologies	IN:S69
+B141	W4323269219	F	2023	OLAP Concept as a Basis for Business Analysis of Multidimensional Data Structures	E-VENUE
+B142	W4295159821	F	2022	TinyLFU-based semi-stream cache join for near-real-time data warehousing	IN:S70
+B143	W4411431418	F	2020	Real-Time Data Processing in Data Warehousing: Integrating SQL Warehouses with In-Memory Analytics	E-VENUE
+B144	W7134281976	F	2019	Architecting Near Real Time Data Integration Pipelines with PowerExchange and IICS Streaming	E-VENUE
+B145	W4230085849	F	2020	Implementation of Data Backup and Synchronization Based on Identity Column Real Time Data Warehouse	E-VENUE
+B146	W4399666855	F	2024	Improving data latency in ETL with filtering algorithms for stream processing	E-VENUE
+B147	W4404111928	F	2024	Real-Time Data Integration in the Cloud with Informatica PowerCenter	E-VENUE
+B148	W3185632132	F	2021	A Cloud-Native Serverless Approach for Implementation of Batch Extract-Load Processes in Data Lakes	IN:S71
+B149	W4366758336	F	2023	Developing an ETL Pipeline for Data Analysis	E-VENUE
+B150	W4367591254	F	2023	Utilizing an Airline Data Warehouse for Website Data Analytics	E-SCOPE
+B151	W2914832911	F	2018	Business Solution for Choosing Products Using Data Warehouse in Payment Solution	E-SCOPE
+B152	W4210300146	F	2022	Adaptive Fault Resolution for Database Replication Systems	E-SCOPE
+B153	W4200178327	F	2021	An Innovative Method to Extract Data in a Real-time Data Warehousing Environment	E-VENUE
+B154	W4206267172	F	2021	Early Conflict Checking in Two-Phase Commit Protocol for Replicated State Machines	E-VENUE
+B155	W4225725020	F	2021	Research on Real-time Data Warehouse Technology for Sea Battlefield	E-VENUE
+B156	W4319430691	F	2022	Data Movement Optimizer for HTAP Architecture with Deep Reinforcement Learning	E-ENGINE
+B157	W4391889154	F	2024	Asynchronous Data Stream Ingestion in Distributed Cloud Infrastructure	E-VENUE
+B158	W4412032596	F	2025	Leveraging SonarQube and Snowflake for Advanced ETL Solutions	E-VENUE
+B159	W4415160475	F	2025	A Microservice System Architecture for Receiving ETL System Patterns	E-SCOPE
+B160	W4415516252	F	2025	A New Approach to Matching Big Data Sources in a Semi-structured Data Warehouse Context	E-VENUE
+B161	W4415720207	F	2025	Feature Centric Schematic Tree Based Big Data Management Using Efficient ETL	E-VENUE
+B162	W7124173549	F	2026	Automating Snowflake Snowpipe Ingestion from Amazon S3 with SQS	E-VENUE
+B163	W7127042151	F	2019	Valuating Apache Kafka as a Unified Messaging Backbone for Enterprise Data Pipelines	E-VENUE
+B164	W7128293357	F	2023	Scalable Risk-Aware ETL Pipelines for Enterprise Subledger Analytics	E-VENUE
+B165	W7134918782	F	2026	Strategic Optimization of ETL Architectures for Financial Data Warehouse Systems	E-VENUE
+B166	W7154716841	F	2023	Arquiteturas de dados para analytics: padroes de integracao, ETL/ELT e sustentacao de pipelines	E-VENUE
+B167	W7212010602	F	2026	A Feature Model-Based Reference Architecture for Data Lake Ingestion	E-VENUE
+B168	W7214995862	F	2026	A composite latency model for evaluating hybrid OLTP/OLAP information systems	E-VENUE

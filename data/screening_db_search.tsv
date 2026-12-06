@@ -1,0 +1,93 @@
+rank	openalex	year	venue	title	decision
+T9	W7223692150	2026	International Conference on Intelligent Cyber	Dynamic Data Pipeline Optimization for High Volume Financial Transaction Processing	E-ML
+T24	W7203694077	2026	International Conference on Emerging Trends i	Apache Kafka for Real-Time Data Integration: A Scalability and Performance Assessment	IN:S01
+T32	W7171383402	2026	International Conference on Computer Networks	Scalable Event-Driven Architectures for Distributed Retail Data Collection using ActiveMQ Artemis	IN:S02
+T41	W7165785370	2026	Chinese Control and Decision Conference (CCDC	Layered Scalable Data Lake Architecture for Game Engine Big Data	E-SCOPE
+T43	W7163880661	2026	International Conference on Innovative Resear	Trustworthy DataOps for the Medallion Lakehouse	E-GOV
+T58	W7213399765	2026	International Conference on Trends in Quantum	Real-Time Database Replication System with Change Data Capture for Heterogeneous Databases	IN:S03
+T61	W7154938834	2026	IEEE SoutheastCon	Modernizing Legacy CRM into Insight Platforms in Regulated Domains Using Microservices and Governed Data Pipelines	IN:S04
+T62	W7154941587	2026	IEEE SoutheastCon	Automated Schema Enforcement and Stateless Deduplication in Distributed Data Pipelines: A Contract-Driven Approach	E-GOV
+T63	W7154944712	2026	IEEE SoutheastCon	Designing Event Driven Data Synchronization for Regulatory Grade Financial Platforms	IN:S05
+T66	W7147086481	2026	International Conference on Sentiment Analysi	Architectural Considerations for Data Engineering for Building Scalable, Governed Data Pipelines	E-GOV
+T98	W7202159540	2026	Lecture notes in computer science	SmartIngest: A Unified Framework for Adaptive Data Ingestion and Management in Lakehouse Architectures	E-INFO
+T105	W7212829018	2026	Proceedings of the VLDB Endowment	The Dataflow Model Revisited	E-SCOPE
+T117	W7172379499	2026	International Conference on Inventive Computa	Real-Time Data Processing in Cloud-Native Applications using Azure Stream Analytics and ML	E-SCOPE
+T122	W7165562371	2026	ACM International Conference on Distributed a	Alloy: Transparent Proxy-Based Coupling Between Stream Processing and Storage	E-SCOPE
+T123	W7165201516	2026	Communications in computer and information sc	Optimizing Mobility: A Scalable Real-Time Warehouse for Intelligent Transportation Analytics	E-INFO
+T128	W7171424158	2026	International Conference on Computer Networks	Resilient Payment Data Platforms: High Availability, Disaster Recovery, and Regulatory Continuity	E-SCOPE
+T133	W7214787730	2026	Technology and Innovation Conference (TIC)	Architecting Enterprise Data Platforms in Global Asset Management: A Case Study on Aladdin Data Cloud Strategy	IN:S06
+T149	W7163380654	2026	International Conference on Trends in Electro	A Scalable Cloud-Integrated Architecture for Real-Time Processing of Large-Scale E-Commerce Data	E-SCOPE
+T154	W7149961068	2026	Information systems engineering and managemen	Bridging Data and AI: A Scalable Open-Source Framework for Real-Time Analytics in Regulated Financial Platforms	E-INFO
+T181	W7134938660	2026	International Conference on Communication Sys	Event Sourcing with Kafka Streams: A Comprehensive Benchmark Against CRUD for Financial Workloads	IN:S07
+T187	W7169873293	2026	IEEE Access	Micro-Batch Size as a Multi-Objective Design Parameter for Streaming Lakehouse Ingestion	IN:S08
+T196	W7160424364	2025	International Conference on Computer and Info	Fast, Fault-Tolerant, and Affordable: A Modern Data Lakehouse ETL Pipeline for Emerging Economies	IN:S09
+T197	W4417529806	2025	International Conference on Intelligent Cyber	Analysis of Design Patterns and Benchmark Practices in Apache Kafka Event-Streaming Systems	E-SEC
+T200	W7134188322	2025	IEEE International Conference on Big Data	Practicing HTAP in the Cloud: Evaluating TiDB Against OLTP and OLAP Systems	IN:S10
+T205	W7128783587	2025	International Conference on Ubiquitous Comput	Next-Gen Healthcare Claims Optimization: DL-Based ResAttBiL Integrated with CDC	E-ML
+T211	W7124481910	2025	International Conference on Informatics and C	A Hybrid Snapshot Architecture Using Firestore and Google Cloud Storage for Medical Reporting Optimization	IN:S11
+T214	W7133189006	2025	International Conference on Advanced Technolo	Serverless Data Lake Architecture Using BigQuery and Cloud Functions	E-SCOPE
+T218	W4417509771	2025	International Conference on Sustainability, I	Scalable Data Solutions with APIs, Cloud Pipelines, and Predictive Analytics	E-SCOPE
+T219	W4417509958	2025	International Conference on Sustainability, I	Modern Data Engineering for Cloud Etl, Migration, and Scalable Analytics	E-SCOPE
+T220	W4413344498	2025	Lecture notes in computer science	Data Integration in the AI Era: Research Trends and Still Open Issues	E-INFO
+T221	W4414241821	2025	Proceedings of the VLDB Endowment	Streaming View: An Efficient Data Processing Engine for Modern Real-Time Data Warehouse of Alibaba Cloud	IN:S12
+T223	W4414267116	2025	Proceedings of the VLDB Endowment	Freely Moving between the OLTP and OLAP Worlds: Hermes - An High-Performance OLAP Accelerator for MySQL	IN:S13
+T231	W4411374154	2025	ACM SIGMOD	Streaming Democratized: Ease Across the Latency Spectrum with Delayed View Semantics and Snowflake Dynamic Tables	IN:S14
+T233	W4413459534	2025	International Conference on Computing Technol	Enabling Real-Time Fraud Detection: A Scalable CDC Architecture for Data-Driven Security	IN:S15
+T240	W4409796807	2025	International Conference on Machine Learning	Building Privacy-Aware Data Pipelines: Balancing Scalability, Compliance, and Performance	E-ML
+T241	W4411600516	2025	International Conference on Signal Processing	A Hybrid ETL Framework for Optimized Data Ingestion and Real-Time Processing in Data Lakehouse Architectures using AI-Driven Orchestration	E-ML
+T263	W7167044982	2025	IEEE International Conference on Cybernetics	Modern Data Engineering: Integrating Databricks, Azure, and Power BI for Real-Time Analytics	E-SCOPE
+T278	W4416402724	2025	International Conference on Intelligent Commu	Cross-Platform Data Synchronization Mechanism of SSM Campus Transaction System Under Hybrid Cloud Architecture	E-SCOPE
+T287	W4414266791	2025	Proceedings of the VLDB Endowment	Ursa: A Lakehouse-Native Data Streaming Engine for Kafka	IN:S16
+T288	W4414267095	2025	Proceedings of the VLDB Endowment	Bringing the Operational and Analytical Worlds Together with Lakebase	E-KEYNOTE
+T306	W4413092871	2025	ACM International Conference on Distributed a	A Tale of Many Streams: Characterizing a Hybrid Batch-Stream Production Workload in Digazu	E-SCOPE
+T312	W4413953486	2025	Proceedings of the VLDB Endowment	Hermes: Off-the-Shelf Real-Time Transactional Analytics	IN:S17
+T322	W4408857291	2024	International Conference on Information Techn	Designing a Cloud Architecture for SLA Requirements in Bulk Payment Case Queries: Comparative analysis	IN:S18
+T324	W4405975688	2024	IEEE/ACM Symposium on Edge Computing (SEC)	Towards a Distributed Data Mesh Model for the IoT-Edge-Cloud Continuum in Smart Cities	IN:S19
+T329	W4402480225	2024	Communications in computer and information sc	Designing a Data Pipeline Architecture for Intelligent Analysis of Streaming Data	E-INFO
+T330	W4402811694	2024	International Conference on Innovations in In	Replication as Lineage Mechanism for Materialized Views in Lakehouse Architectures	E-GOV
+T335	W4400880564	2024	ACM International Conference on Distributed a	Continuous Data Ingestion and Transformation in Snowflake	IN:S20
+T341	W4390663640	2024	Journal of Cloud Computing	An efficient hybrid optimization of ETL process in data warehouse of cloud architecture	E-SCOPE
+T342	W4403390439	2024	IEEE Access	Data Ingestions as a Service (DIaaS)	E-SCOPE
+T345	W4413393193	2024	International Academic Exchange Conference	Research on Synchronous Optimization for Data Loss and Data Consistency Based on Elasticsearch	E-SCOPE
+T368	W4390548006	2024	Joint International Conference on Data Scienc	STRCUBE - An architecture and Reference Implementation for Streaming Star Schema	E-SCOPE
+T373	W4396949642	2023	International Conference on Smart Cities 4.0	Cloud Based Data Warehousing: Challenges and Criteria	E-SCOPE
+T374	W4385958576	2023	Lecture notes in computer science	Data Integration Revitalized: From Data Warehouse Through Data Lake to Data Mesh	IN:S21
+T382	W4367048659	2023	Heliyon	A non-intrusive and reactive architecture to support real-time ETL processes in data warehousing environments	IN:S22
+T394	W4387951036	2023	International Conference on I-SMAC	Implications of Brewer's Rule in Data Warehouse Design	IN:S23
+T405	W4313593990	2023	Future Generation Computer Systems	The stream data warehouse: Page replacement algorithms and quality of service metrics	E-INFO
+T409	W4312634207	2022	Lecture notes in computer science	Data Integration, Cleaning, and Deduplication: Research Versus Industrial Projects	E-INFO
+T417	W4386160477	2022	International Conference on Computational Sci	Sparrow Tracer: Scalable Real Time Metrics from Event Log Pipelines at Twitter	IN:S24
+T430	W4283400309	2022	ACM Workshop on Hot Topics in Storage	Infusing pub-sub storage with transactions	E-SCOPE
+T432	W4281774998	2022	ACM SIGMOD	How Good is My HTAP System?	IN:S25
+T438	W4313447051	2022	Communications in computer and information sc	Towards Low-Latency Big Data Infrastructure at Sangfor	E-INFO
+T441	W3196455117	2021	Lecture notes in computer science	A Workload-Aware Change Data Capture Framework for Data Warehousing	IN:S26
+T443	W3170350507	2021	ACM SIGKDD	Clockwork: A Delay-Based Global Scheduling Framework for More Consistent Landing Times in the Data Warehouse	E-SCOPE
+T444	W3185066020	2021	IEEE Access	The Logical Timestamp Skew Anomaly in Event-Replicated Transaction Schedulers	IN:S27
+T467	W3176922026	2021	IFIP advances in information and communicatio	TYPHON: Hybrid Data Lakes for Real-Time Big Data Analytics	IN:S28
+T468	W3176171201	2021	ACM SIGMOD	Consistency and Completeness: Rethinking Distributed Stream Processing in Apache Kafka	IN:S29
+T477	W3097358640	2020	Communications in computer and information sc	Towards Guaranteeing Global Consistency for Peer-Based Data Integration Architecture	E-INFO
+T482	W3094520397	2020	IEEE Access	Big Data Velocity Management-From Stream to Warehouse via High Performance Memory Optimized Index Join	IN:S30
+T496	W3044128525	2020	IEEE TKDE	Karst: Transactional Data Ingestion Without Blocking on a Scalable Architecture	IN:S31
+T500	W3022794498	2020	Communications in computer and information sc	Detecting Duplicates in Real-Time Data Warehouse Using Bloom Filter-Based Approach	E-INFO
+T503	W3032176775	2020	IEEE ICDE	Oracle Database In-Memory on Active Data Guard: Real-time Analytics on a Standby Database	IN:S32
+T510	W2987794387	2019	Journal Of Big Data	An adaptive and real-time based architecture for financial data integration	IN:S33
+T519	W2956128388	2019	Advances in intelligent systems and computing	Data Integration Patterns in the Context of Enterprise Data Management	IN:S34
+T523	W2928459772	2019	IEEE International Conference on Big Data and	Flexible Framework for Data Integration and Update Propagation: System Aspect	E-SCOPE
+T524	W3008056384	2019	IEEE BigData	Kafka: the Database Inverted, but Not Garbled or Compromised	IN:S35
+T529	W4233297996	2019	Lecture notes in business information process	Towards Dynamic Data Placement for Polystore Ingestion	E-INFO
+T543	W2954853526	2019	IEEE/ACM CCGrid	ePipe: Near Real-Time Polyglot Persistence of HopsFS Metadata	IN:S36
+T547	W2905044464	2018	The Journal of Supercomputing	A rewrite/merge approach for supporting real-time data warehousing via lightweight data integration	IN:S37
+T548	W2905144228	2018	Lecture notes in computer science	Streaming ETL in Polystore Era	IN:S38
+T551	W2912335482	2018	ISPAN	Bank Big Data Architecture Based on Massive Parallel Processing Database	IN:S39
+T554	W2807862701	2018	Lecture notes in business information process	Data Quality Problems in TPC-DI Based Data Integration Processes	E-GOV
+T555	W2800321615	2018	The VLDB Journal	Parallel replication across formats for scaling out mixed OLTP/OLAP workloads in main-memory databases	IN:S40
+T572	W2891193469	2018	IEEE International Conference on Services Com	StreamDB: A Unified Data Management System for Service-Based Cloud Application	E-ENGINE
+T580	W2757919840	2017	ACM SoCC	No data left behind: real-time insights from a complex data ecosystem	IN:S41
+T581	W2753767407	2017	Proceedings of the VLDB Endowment	Parallel replication across formats in SAP HANA for scaling out mixed OLTP/OLAP workloads	E-DUP
+T582	W2743179735	2017	ICRIIS	The challenges of Extract, Transform and Loading (ETL) system implementation for near real-time environment	IN:S42
+T584	W2611307131	2017	Information Systems	Distributed snapshot maintenance in wide-column NoSQL databases using partitioned incremental ETL pipelines	IN:S43
+T585	W2606409849	2017	ACM/SPEC ICPE	HTAPBench: Hybrid Transactional and Analytical Processing Benchmark	IN:S44
+T592	W2777193680	2017	Lecture notes in computer science	Senska - Towards an Enterprise Streaming Benchmark	E-INFO
+T598	W2755880841	2017	Lecture notes in computer science	A Multi-way Semi-stream Join for a Near-Real-Time Data Warehouse	IN:S45
+T602	W2783109686	2017	International Conference on Advances in ICT	Hybrid framework for master data management	E-SCOPE
+T612	W2616622608	2017	IEEE ICDE	DistributedLog: A High Performance Replicated Log Service	E-SCOPE
