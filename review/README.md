@@ -9,7 +9,8 @@ S50, S54, S63, S65, S66, S68, S71.
 | `sample_abstracts.tsv` | Titres et résumés de l'échantillon, sans aucune classification |
 | `prompt_llm.md` | Consigne et grille données au second évaluateur |
 | `llm_codes.tsv` | Réponse brute du second évaluateur (à ajouter) |
-| `arbitrage.tsv` | Désaccords générés par `scripts/kappa.py`, tranchés par l'auteur |
+| `arbitrage.xlsx`, `arbitrage.tsv` | Les 39 désaccords et la décision de l'auteur, avec justification |
+| `recodage_tradeoff.tsv` | Recodage de la facette `tradeoff` sur les 56 autres études avec la règle stricte |
 
 Procédure :
 
@@ -21,3 +22,19 @@ Procédure :
 6. Reporter les décisions dans `data/primary_studies.tsv`, puis relancer `scripts/analysis.py` et `scripts/build_xlsx.py`.
 
 Second évaluateur utilisé : GPT-6 (OpenAI), le 6 décembre 2026.
+
+## Résultats (accord avant arbitrage, `python scripts/kappa.py`)
+
+| Facette | Kappa | Accord brut |
+|---|---|---|
+| paradigm | 0,79 | 80 % |
+| decoupling | 0,62 | 73 % |
+| contribution | 0,56 | 67 % |
+| quality | 0,54 | 27 % de lignes identiques |
+| research_type | 0,30 | 53 % |
+| tradeoff | -0,05 | 40 % |
+
+Les kappas des facettes à plusieurs codes sont la moyenne des kappas calculés code par code.
+La classification d'avant arbitrage est conservée dans `data/primary_studies_initial.tsv`.
+L'accord nul sur `tradeoff` (8 désaccords sur 9 dans le même sens) a conduit à durcir la règle
+et à recoder cette facette sur l'ensemble du corpus : 41 études codées Y avant, 15 après.

@@ -1,40 +1,40 @@
 id	facette	code_initial	code_llm	decision_finale	justification
-S14	research_type	EVAL	EXP		
-S38	research_type	SP	PHIL		
-S40	research_type	VAL	SP		
-S49	research_type	PHIL	EXP		
-S50	research_type	VAL	EVAL		
-S66	research_type	SP	VAL		
-S71	research_type	VAL	SP		
-S14	contribution	SYS	ARCH		
-S29	contribution	SYS	ARCH		
-S38	contribution	METH	CONC		
-S40	contribution	SYS	METH		
-S49	contribution	CONC	BENCH		
-S01	tradeoff	Y	N		
-S14	tradeoff	Y	N		
-S16	tradeoff	Y	N		
-S40	tradeoff	Y	N		
-S41	tradeoff	Y	N		
-S50	tradeoff	Y	N		
-S54	tradeoff	Y	N		
-S65	tradeoff	Y	N		
-S66	tradeoff	N	Y		
-S14	paradigm	NRT	EVENT|NRT		
-S16	paradigm	EVENT	EVENT|NRT		
-S50	paradigm	CDC|NRT	EVENT|NRT		
-S16	decoupling	BUFFER	NONE		
-S50	decoupling	BUFFER|LOG	NONE		
-S63	decoupling	ISOL	NONE		
-S68	decoupling	LOG	NONE		
-S14	quality	CONS|COST|CPLX|FRESH	CONS|COST|CPLX|FRESH|PERF		
-S16	quality	COST|CPLX|FRESH|PERF	CONS|COST|FRESH|PERF		
-S29	quality	CONS|COST|PERF|RES	CONS|COST|FRESH|PERF|RES		
-S40	quality	FRESH|PERF|SRC	PERF		
-S41	quality	FRESH|PERF|SRC	CPLX|FRESH|PERF		
-S49	quality	COST|CPLX	COST|FRESH|PERF		
-S50	quality	FRESH|PERF|SRC	FRESH|PERF		
-S63	quality	FRESH|PERF	PERF		
-S66	quality	CPLX|PERF	CPLX|FRESH|PERF		
-S68	quality	FRESH|SRC	CONS|FRESH		
-S71	quality	COST|PERF			
+S14	research_type	EVAL	EXP	EVAL	Semble déployé chez Snowflake et évoque implémentation chez users à la fin.
+S38	research_type	SP	PHIL	SP	Titre trop précis pour une PHIL
+S40	research_type	VAL	SP	VAL	Selon résumé de la version de conférence
+S49	research_type	PHIL	EXP	OPIN	Avis sur l'existant
+S50	research_type	VAL	EVAL	EVAL	Derniere phrase dit que c'est déployé
+S66	research_type	SP	VAL	VAL	Tests évoqués
+S71	research_type	VAL	SP	SP	Pas de tests évoqués dans le titre
+S01	tradeoff	Y	N	Y	More brokers ect..
+S14	tradeoff	Y	N	N	Pas mentionné
+S16	tradeoff	Y	N	N	Experimental results show that Ursa matches the performance of traditional Kafka clusters at a fraction of the cost, offering up to a 10x reduction in infrastructure expenses.
+S40	tradeoff	Y	N	N	Pas moyen de savoir (sans résumé) ; règle stricte : compromis non explicite donc N
+S41	tradeoff	Y	N	N	Pas mentionné
+S50	tradeoff	Y	N	N	Pas mentionné
+S54	tradeoff	Y	N	N	Pas mentionné
+S65	tradeoff	Y	N	N	Pas mentionné
+S66	tradeoff	N	Y	Y	Results show slightly higher latency and memory usage
+S14	contribution	SYS	ARCH	SYS	Dynamic tables
+S29	contribution	SYS	ARCH	SYS	Kafka Streams
+S38	contribution	METH	CONC	METH	"""we present a new approach"""
+S40	contribution	SYS	METH	METH	"""we propose a novel database replication architecture called HANA Asynchronous Parallel Table Replication (ATR)"""
+S49	contribution	CONC	BENCH	CONC	On dirait surtout une étude de l'existant
+S14	paradigm	NRT	EVENT|NRT	EVENT|NRT	Stream processing
+S16	paradigm	EVENT	EVENT|NRT	EVENT|NRT	quasi temps reel
+S50	paradigm	CDC|NRT	EVENT|NRT	EVENT|NRT	Pipeline de flux
+S16	decoupling	BUFFER	NONE	NONE	
+S50	decoupling	BUFFER|LOG	NONE	NONE	
+S63	decoupling	ISOL	NONE	NONE	
+S68	decoupling	LOG	NONE	LOG	
+S14	quality	CONS|COST|CPLX|FRESH	CONS|COST|CPLX|FRESH|PERF	CONS|COST|CPLX|FRESH|PERF	
+S16	quality	COST|CPLX|FRESH|PERF	CONS|COST|FRESH|PERF	COST|CPLX|CONS|FRESH|PERF	
+S29	quality	CONS|COST|PERF|RES	CONS|COST|FRESH|PERF|RES	CONS|COST|FRESH|PERF|RES	
+S40	quality	FRESH|PERF|SRC	PERF	FRESH|PERF	
+S41	quality	FRESH|PERF|SRC	CPLX|FRESH|PERF	CPLX|FRESH|PERF	
+S49	quality	COST|CPLX	COST|FRESH|PERF	COST|FRESH|PERF|CPLX	
+S50	quality	FRESH|PERF|SRC	FRESH|PERF	FRESH|PERF	
+S63	quality	FRESH|PERF	PERF	PERF	
+S66	quality	CPLX|PERF	CPLX|FRESH|PERF	CPLX|FRESH|PERF	
+S68	quality	FRESH|SRC	CONS|FRESH	FRESH|SRC|CONS	
+S71	quality	COST|PERF		COST|PERF	

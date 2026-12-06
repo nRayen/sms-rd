@@ -12,7 +12,9 @@ Auteur : Rayen Ndiaye. Tuteur : Adel Noureddine.
 | `data/screening_db_search.tsv` | Les 92 enregistrements retenus sur titre (sur 613) et la décision sur résumé |
 | `data/screening_snowballing.tsv` | Les 169 candidats du snowballing (arrière/avant) et leur décision |
 | `data/sms_extraction.xlsx` | Classeur Excel : études primaires, screening, études secondaires et onglet de synthèse calculé par formules |
-| `data/primary_studies.tsv` | Les 71 études primaires et leur classification (grille d'extraction) |
+| `data/primary_studies.tsv` | Les 71 études primaires et leur classification finale (après relecture) |
+| `data/primary_studies_initial.tsv` | Classification avant relecture, conservée pour le calcul d’accord |
+| `review/` | Relecture par un second évaluateur : échantillon, consigne, réponse, arbitrage, recodage |
 | `data/codebook.md` | Définition de chaque facette et de chaque code |
 | `data/secondary_studies.tsv` | Études secondaires existantes analysées (section 3 du rapport) |
 | `data/stats.md` | Statistiques générées par `scripts/analysis.py` |

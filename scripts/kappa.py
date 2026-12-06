@@ -1,7 +1,7 @@
 """Accord entre la classification initiale et celle du second évaluateur (LLM).
 
 Usage : python scripts/kappa.py
-Entrées : data/primary_studies.tsv (classification initiale)
+Entrées : data/primary_studies_initial.tsv (classification initiale, avant arbitrage)
           review/llm_codes.tsv     (réponse du second évaluateur, format décrit dans review/prompt_llm.md)
 Sorties : affichage des kappas par facette et review/arbitrage.tsv (un désaccord par ligne, à trancher)
 """
@@ -38,7 +38,7 @@ def landis_koch(k):
     return "nul"
 
 
-init = load(ROOT / "data" / "primary_studies.tsv")
+init = load(ROOT / "data" / "primary_studies_initial.tsv")  # classification avant arbitrage
 llm = load(ROOT / "review" / "llm_codes.tsv")
 ids = sorted(llm)
 missing = [i for i in ids if i not in init]
@@ -69,9 +69,9 @@ for facet, codes in MULTI.items():
     k = sum(ks) / len(ks)
     print(f"{facet:<15}{k:>8.2f}{exact / len(ids):>9.0%}  {landis_koch(k)} (moyenne des kappas par code)")
 
-out = ROOT / "review" / "arbitrage.tsv"
+out = ROOT / "review" / "desaccords.tsv"  # ne pas écraser arbitrage.tsv (décisions de l'auteur)
 with open(out, "w", newline="", encoding="utf-8") as f:
-    w = csv.writer(f, delimiter="\t")
+    w = csv.writer(f, delimiter="\t", lineterminator="\n")
     w.writerow(["id", "facette", "code_initial", "code_llm", "decision_finale", "justification"])
     w.writerows([*r, "", ""] for r in rows)
 print(f"\n{len(rows)} désaccords à trancher -> {out}")

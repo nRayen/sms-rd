@@ -1,0 +1,57 @@
+id	tradeoff_initial	tradeoff_recode	justification
+S02	N	N	Aucun compromis formulé explicitement dans le résumé
+S03	N	N	Aucun compromis formulé explicitement dans le résumé
+S04	N	N	Aucun compromis formulé explicitement dans le résumé
+S05	Y	Y	Plateformes qui « must balance timeliness with verifiable correctness »
+S06	N	N	Aucun compromis formulé explicitement dans le résumé
+S07	Y	N	Aucun compromis formulé explicitement dans le résumé
+S08	Y	Y	Taille de micro-lot comme paramètre multi-objectif (débit, fragmentation)
+S09	N	N	Aucun compromis formulé explicitement dans le résumé
+S10	Y	N	Aucun compromis formulé explicitement dans le résumé
+S11	Y	N	Aucun compromis formulé explicitement dans le résumé
+S12	Y	Y	Lambda/Kappa : fraîcheur obtenue au prix de complexité et de difficultés de cohérence
+S13	Y	Y	Multi-nœud : « baseline drop in performance (but might scale) » ; attente pour garantir la fraîcheur
+S15	N	N	Aucun compromis formulé explicitement dans le résumé
+S17	Y	N	Aucun compromis formulé explicitement dans le résumé
+S18	Y	N	Aucun compromis formulé explicitement dans le résumé
+S19	N	N	Aucun compromis formulé explicitement dans le résumé
+S20	Y	Y	Coût et inefficacité empêchaient des ingestions et rafraîchissements fréquents (fraîcheur contre coût)
+S21	N	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S22	N	N	Aucun compromis formulé explicitement dans le résumé
+S23	Y	Y	« trade-offs companies must make » entre cohérence, disponibilité et tolérance au partitionnement
+S24	N	N	Aucun compromis formulé explicitement dans le résumé
+S25	Y	Y	La frontière de débit mesure l'interférence : le débit analytique se paie sur le débit transactionnel
+S26	Y	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S27	Y	Y	Concurrence contre correction : tout ordonnanceur non déterministe est sujet à l'anomalie
+S28	N	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S30	N	N	Aucun compromis formulé explicitement dans le résumé
+S31	Y	Y	Transactions strictes peu scalables contre transactions relâchées scalables
+S32	Y	N	Aucun compromis formulé explicitement dans le résumé
+S33	N	N	Aucun compromis formulé explicitement dans le résumé
+S34	Y	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S35	Y	Y	« Running everything on a single system leads to tradeoffs » entre analytique et transactionnel
+S36	N	N	Aucun compromis formulé explicitement dans le résumé
+S37	Y	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S39	N	N	Aucun compromis formulé explicitement dans le résumé
+S42	Y	N	Aucun compromis formulé explicitement dans le résumé
+S43	Y	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S44	Y	Y	Requêtes OLAP « limited by an admissible impact on OLTP performance »
+S45	N	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S46	Y	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S47	Y	N	Aucun compromis formulé explicitement dans le résumé
+S48	Y	N	Aucun compromis formulé explicitement dans le résumé
+S51	Y	N	Aucun compromis formulé explicitement dans le résumé
+S52	N	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S53	N	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S55	Y	N	Aucun compromis formulé explicitement dans le résumé
+S56	N	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S57	N	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S58	Y	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S59	Y	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S60	Y	N	Aucun compromis formulé explicitement dans le résumé
+S61	Y	N	Aucun compromis formulé explicitement dans le résumé
+S62	N	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S64	N	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S67	Y	Y	Surcoût de performance (« overhead ») explicitement mesuré en contrepartie de l'intégration logique
+S69	N	N	Sans résumé : compromis non vérifiable, donc N (règle stricte)
+S70	N	N	Aucun compromis formulé explicitement dans le résumé
