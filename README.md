@@ -11,10 +11,12 @@ Auteur : Rayen Ndiaye. Tuteur : Adel Noureddine.
 | `search/search_log.md` | Chaînes de recherche exactes, filtres, date d'exécution, compteurs, requêtes pilotes, codes de décision |
 | `data/screening_db_search.tsv` | Les 92 enregistrements retenus sur titre (sur 613) et la décision sur résumé |
 | `data/screening_snowballing.tsv` | Les 169 candidats du snowballing (arrière/avant) et leur décision |
+| `data/sms_extraction.xlsx` | Classeur Excel : études primaires, screening, études secondaires et onglet de synthèse calculé par formules |
 | `data/primary_studies.tsv` | Les 71 études primaires et leur classification (grille d'extraction) |
 | `data/codebook.md` | Définition de chaque facette et de chaque code |
 | `data/secondary_studies.tsv` | Études secondaires existantes analysées (section 3 du rapport) |
 | `data/stats.md` | Statistiques générées par `scripts/analysis.py` |
+| `scripts/build_xlsx.py` | Régénère le classeur Excel à partir des fichiers TSV |
 | `scripts/analysis.py` | Démographie et bubble charts (pandas, matplotlib) |
 | `scripts/fetch_openalex.py` | Rejoue les requêtes Q1/Q2 et enrichit les métadonnées via l'API OpenAlex |
 | `figures/` | Figures du rapport |
@@ -22,8 +24,9 @@ Auteur : Rayen Ndiaye. Tuteur : Adel Noureddine.
 ## Reproduire
 
 ```bash
-pip install pandas matplotlib
+pip install pandas matplotlib openpyxl
 python scripts/analysis.py                 # régénère figures/ et data/stats.md
+python scripts/build_xlsx.py               # régénère data/sms_extraction.xlsx
 python scripts/fetch_openalex.py search    # rejoue la recherche (réseau requis)
 python scripts/fetch_openalex.py enrich    # ajoute auteurs complets et résumés
 ```
